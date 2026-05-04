@@ -103,6 +103,37 @@ To install as a mobile app:
 - **iOS Safari**: Share → *Add to Home Screen*
 - **Android Chrome**: ⋮ → *Install app*
 
+## One-click deploy (Vercel)
+
+The fastest way to test on a phone:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fkarim-innsmart%2Fmasir&project-name=masir&repository-name=masir)
+
+Or from `vercel.com/new`:
+
+1. **Import** `karim-innsmart/masir`, branch `claude/ram-passenger-journey-platform-grjvT`.
+2. Vercel auto-detects Next.js — leave defaults, hit **Deploy**.
+3. Open the resulting `https://<name>.vercel.app` URL on iPhone Safari.
+4. *Share → Add to Home Screen* to install the PWA.
+
+### CI / CD on push
+
+`.github/workflows/` is wired up:
+
+- **`ci.yml`** — typecheck + production build on every push and PR.
+- **`deploy.yml`** — Vercel preview URL per branch, auto-promoted to production on
+  merge to `main`. Adds a sticky comment with the preview link on every PR.
+
+To enable automatic deploys, add three repository secrets:
+
+| Secret | Where to find it |
+| --- | --- |
+| `VERCEL_TOKEN` | `vercel.com/account/tokens` → *Create* |
+| `VERCEL_ORG_ID` | `cat .vercel/project.json` after a manual `vercel link`, or Vercel team settings |
+| `VERCEL_PROJECT_ID` | same `project.json`, after linking |
+
+Once set, every push gets a fresh preview URL — no laptop needed.
+
 ---
 
 ## Mapping to the challenge’s strategic pillars
