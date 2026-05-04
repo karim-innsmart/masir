@@ -1,0 +1,40 @@
+{
+  "name": "MASIR — RAM × ONDA Passenger Journey",
+  "short_name": "MASIR",
+  "description": "Seamless, AI-powered, end-to-end passenger experience by Royal Air Maroc and ONDA.",
+  "start_url": "/home",
+  "id": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1020",
+  "theme_color": "#0A1020",
+  "lang": "en",
+  "categories": ["travel", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Boarding pass",
+      "short_name": "Pass",
+      "url": "/checkin"
+    },
+    {
+      "name": "Sahab AI",
+      "short_name": "Sahab",
+      "url": "/support"
+    },
+    {
+      "name": "Track baggage",
+      "short_name": "Bag",
+      "url": "/baggage"
+    }
+  ],
+  "prefer_related_applications": false
+}
